@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Job Search App</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Job Finder</h1>
+  <button id="refreshBtn">🔄 Refresh</button>
+  <button id="wishlistToggle">⭐ Wishlist</button>
+  <button id="contrastToggle">High Contrast</button>
+</header>
+
+<section class="search-section">
+  <input type="text" id="keywordInput" placeholder="Search roles or skills..." aria-label="Search jobs">
+  
+  <select id="jobTypeFilter">
+    <option value="">All Types</option>
+    <option value="full_time">Full-time</option>
+    <option value="part_time">Part-time</option>
+    <option value="contract">Contract</option>
+    <option value="internship">Internship</option>
+  </select>
+
+  <select id="categoryFilter">
+    <option value="">All Industries</option>
+    <option value="software-dev">Tech</option>
+    <option value="finance">Finance</option>
+    <option value="healthcare">Healthcare</option>
+    <option value="education">Education</option>
+  </select>
+
+  <button id="searchBtn">Search</button>
+</section>
+
+<main>
+  <section id="results" class="grid"></section>
+  <button id="loadMoreBtn">Load More</button>
+
+  <section id="wishlistSection" class="hidden">
+    <h2>Saved Jobs</h2>
+    <div id="wishlistContainer" class="grid"></div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
